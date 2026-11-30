@@ -2286,24 +2286,6 @@
     "bidders": null
   },
   {
-    "id": "수원지방법원_2025타경58189_1",
-    "court": "수원지방법원",
-    "case_no": "2025타경58189",
-    "region": "경기 수원시",
-    "type": "아파트",
-    "apt_name": "수원아이파크",
-    "lawd_cd": "41113",
-    "exclusive_area": 84.91,
-    "appraisal": 620000000,
-    "won_bid": 708000000,
-    "sale_ratio": 114.2,
-    "result_date": "2026-11-27",
-    "fail_rounds": 0,
-    "eviction": "normal",
-    "address": "경기도 수원시 권선구 권선동 1361 수원아이파크시티2단지 226동 7층702호",
-    "bidders": null
-  },
-  {
     "id": "수원지방법원_2025타경58381_1",
     "court": "수원지방법원",
     "case_no": "2025타경58381",

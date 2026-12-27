@@ -648,24 +648,6 @@
     "bidders": null
   },
   {
-    "id": "평택지원_2024타경55151_1",
-    "court": "평택지원",
-    "case_no": "2024타경55151",
-    "region": "경기 평택시",
-    "type": "아파트",
-    "apt_name": "힐스테이트고덕센트럴",
-    "lawd_cd": "41220",
-    "exclusive_area": 93.12,
-    "appraisal": 812000000,
-    "won_bid": 800000000,
-    "sale_ratio": 98.5,
-    "result_date": "2026-12-22",
-    "fail_rounds": 2,
-    "eviction": "normal",
-    "address": "경기도 평택시 고덕국제대로 77 202동 25층2505호 (고덕동,힐스테이트고덕센트럴)",
-    "bidders": null
-  },
-  {
     "id": "평택지원_2025타경680_1",
     "court": "평택지원",
     "case_no": "2025타경680",
